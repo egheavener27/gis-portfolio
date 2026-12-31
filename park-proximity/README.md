@@ -14,4 +14,4 @@ This analysis was conducted using QGIS. The datasets included park and recreatio
 
 ## Map
 
-![Park Proximity Map](Parks_Proximity_Map.png)
+
